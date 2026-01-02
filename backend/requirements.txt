@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic
+requests
+torch
+google-genai
+Pillow
+openai
+pypdf
+reportlab
+TTS
+faster-whisper
+soundfile
+matplotlib
+pandas
+numpy
+scikit-learn
